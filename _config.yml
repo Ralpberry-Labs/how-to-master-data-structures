@@ -1,0 +1,6 @@
+title: "How to Master Data Structures and Algorithms: The Complete 2027 Roadmap"
+description: "How to master data structures and algorithms: a staged DSA roadmap with time estimates, Big-O tables, interview patterns, the best free books, courses and practice sites, plus tested Python implementations of core data structures."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
